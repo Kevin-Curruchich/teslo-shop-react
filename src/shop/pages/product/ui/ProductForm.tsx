@@ -426,7 +426,7 @@ export const ProductForm = ({
                   />
                   <Button
                     //   onClick={addTag}
-                    className="px-4 py-2rounded-lg "
+                    className="px-4 py-2 rounded-lg"
                   >
                     <Plus className="h-4 w-4" />
                   </Button>

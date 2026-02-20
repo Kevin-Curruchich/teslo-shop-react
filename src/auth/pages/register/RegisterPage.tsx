@@ -22,7 +22,7 @@ export function RegisterPage({
                 </p>
               </div>
               <div className="grid gap-2">
-                <Label htmlFor="email">Nombre compelto</Label>
+                <Label htmlFor="email">Nombre completo</Label>
                 <Input
                   id="username"
                   type="text"

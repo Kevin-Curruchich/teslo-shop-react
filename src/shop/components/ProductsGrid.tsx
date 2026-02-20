@@ -72,7 +72,7 @@ export const ProductsGrid = ({ products }: Props) => {
             <div className="hidden lg:block">
               <FilterSidebar />
             </div>
-            Mobile Filters
+            {/* Mobile Filters */}
             {showFilters && (
               <div className="fixed inset-0 z-50 bg-background p-4 lg:hidden">
                 <div className="flex items-center justify-between mb-6">
