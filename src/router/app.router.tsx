@@ -1,5 +1,5 @@
 import { lazy } from "react";
-import { createBrowserRouter, Navigate } from "react-router";
+import { createHashRouter, Navigate } from "react-router";
 import { ShopLayout } from "../shop/layouts/ShopLayout";
 import { HomePage } from "../shop/pages/home/HomePage";
 import { ProductPage } from "../shop/pages/product/ProductPage";
@@ -19,7 +19,7 @@ const AuthLayout = lazy(() => import("../auth/layout/AuthLayout"));
 
 const AdminLayout = lazy(() => import("../admin/layouts/AdminLayout"));
 
-export const appRouter = createBrowserRouter([
+export const appRouter = createHashRouter([
   //main routes
   {
     path: "/",
